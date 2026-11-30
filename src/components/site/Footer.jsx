@@ -1,13 +1,13 @@
 import ApperIcon from '@/components/ApperIcon'
 import Logo from '@/components/site/Logo'
 import { Link } from '@/lib/router'
-import { COMPANY, buildCallLink, buildWhatsAppLink } from '@/lib/siteData'
+import { COMPANY, MODELS, buildCallLink, buildWhatsAppLink } from '@/lib/siteData'
 
 export default function Footer() {
   const year = new Date().getFullYear()
 
   return (
-    <footer className="border-t border-sidebar-border bg-sidebar text-sidebar-foreground">
+    <footer className="border-t-[3px] border-t-chart-3 bg-sidebar text-sidebar-foreground">
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
         <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
           <div>
@@ -32,11 +32,19 @@ export default function Footer() {
             <ul className="mt-3 space-y-2 text-sm">
               <li><Link to="/" className="text-sidebar-foreground/80 hover:text-sidebar-primary">होम</Link></li>
               <li><Link to="/models" className="text-sidebar-foreground/80 hover:text-sidebar-primary">सभी मॉडल्स</Link></li>
-              <li><Link to="/about" className="text-sidebar-foreground/80 hover:text-sidebar-primary">हमारे बारे में</Link></li>
+ <li><Link to="/about" className="text-sidebar-foreground/80 hover:text-sidebar-primary">हमारे बारे में</Link></li>
               <li><Link to="/#services" className="text-sidebar-foreground/80 hover:text-sidebar-primary">सुविधाएं</Link></li>
               <li><Link to="/#branches" className="text-sidebar-foreground/80 hover:text-sidebar-primary">शोरूम</Link></li>
               <li><Link to="/dealership" className="text-sidebar-foreground/80 hover:text-sidebar-primary">डीलर बनें</Link></li>
               <li><Link to="/#contact" className="text-sidebar-foreground/80 hover:text-sidebar-primary">संपर्क करें</Link></li>
+            </ul>
+            <h4 className="mt-5 font-heading text-sm font-bold uppercase tracking-wide text-sidebar-foreground/70">
+              हमारे मॉडल
+            </h4>
+            <ul className="mt-3 space-y-2 text-sm">
+              {MODELS.map((m) => (
+                <li key={m.slug}><Link to={`/models/${m.slug}`} className="text-sidebar-foreground/80 hover:text-sidebar-primary">{m.name} e-Rickshaw</Link></li>
+              ))}
             </ul>
           </div>
 
@@ -76,7 +84,17 @@ export default function Footer() {
 
         <div className="mt-10 flex flex-col items-center justify-between gap-2 border-t border-sidebar-border pt-6 text-xs text-sidebar-foreground/60 sm:flex-row">
           <p>© {year} {COMPANY.legalName}. सर्वाधिकार सुरक्षित।</p>
-          <p>Website by Orbit Global</p>
+          <p className="rounded-full border border-sidebar-border bg-white/5 px-4 py-1.5">
+            Design &amp; Developed by{' '}
+            <a
+              href="https://orbitcore.in"
+              target="_blank"
+              rel="noopener"
+              className="font-bold text-sidebar-primary underline-offset-4 transition-colors hover:underline"
+            >
+              OrbitCore
+            </a>
+          </p>
         </div>
       </div>
     </footer>

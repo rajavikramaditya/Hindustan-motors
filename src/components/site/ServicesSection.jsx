@@ -10,7 +10,7 @@ export default function ServicesSection() {
             <ApperIcon name="Sparkles" className="h-4 w-4" />
             हमारी सुविधाएं
           </span>
-          <h2 className="mt-4 font-heading text-3xl font-extrabold text-foreground sm:text-4xl">
+          <h2 className="eyebrow-rule mt-4 font-heading text-3xl font-extrabold text-foreground sm:text-4xl">
             गाड़ी खरीदने से लेकर सर्विस तक, हर कदम पर साथ
           </h2>
         </div>

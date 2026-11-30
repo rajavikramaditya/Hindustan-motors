@@ -10,6 +10,7 @@ import WhatsAppFab from '@/components/site/WhatsAppFab';
 import { ThemeProvider } from '@/contexts/ThemeContext';
 import { TooltipProvider } from '@/components/ui/tooltip';
 import { useRoute } from '@/lib/router';
+import { useSeo } from '@/lib/useSeo';
 
 function Page({ path }) {
   if (path === '/models') return <Models />;
@@ -21,12 +22,13 @@ function Page({ path }) {
 
 export default function App() {
   const { path } = useRoute();
+  useSeo(path);
   return (
     <ThemeProvider>
       <TooltipProvider>
         <div className={`min-h-screen bg-background ${path.startsWith('/models/') ? 'pb-16 md:pb-0' : ''}`}>
           <Header path={path} />
-          <main>
+          <main key={path.split('#')[0]} className="page-in">
             <Page path={path} />
           </main>
           <Footer />

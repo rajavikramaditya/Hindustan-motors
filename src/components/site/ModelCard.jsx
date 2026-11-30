@@ -5,14 +5,18 @@ import { modelWhatsApp } from '@/lib/siteData'
 
 export default function ModelCard({ model }) {
   return (
-    <div className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition-all duration-normal hover:-translate-y-1 hover:shadow-lg">
+    <div className="premium-card group flex flex-col overflow-hidden rounded-2xl border border-border bg-card">
       <Link to={`/models/${model.slug}`} className="relative block aspect-square w-full overflow-hidden bg-muted">
         <img
           src={model.img}
           alt={`${model.name} e-Rickshaw`}
           className="h-full w-full object-cover transition-transform duration-slow group-hover:scale-105"
           loading="lazy"
+          decoding="async"
+          width="600"
+          height="600"
         />
+        <span aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-black/25 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
         {model.video && (
           <span className="absolute right-3 top-3 inline-flex items-center gap-1 rounded-full bg-black/70 px-2.5 py-1 text-[11px] font-semibold text-white">
             <ApperIcon name="Play" className="h-3 w-3" /> वीडियो

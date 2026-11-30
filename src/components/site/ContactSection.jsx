@@ -82,7 +82,7 @@ export default function ContactSection() {
             <ApperIcon name="Send" className="h-4 w-4" />
             संपर्क करें
           </span>
-          <h2 className="mt-4 font-heading text-3xl font-extrabold text-foreground sm:text-4xl">
+          <h2 className="eyebrow-rule mt-4 font-heading text-3xl font-extrabold text-foreground sm:text-4xl">
             पूछताछ करें या शिकायत दर्ज करें
           </h2>
           <p className="mt-3 text-muted-foreground">
