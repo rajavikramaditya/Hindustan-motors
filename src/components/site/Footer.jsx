@@ -7,7 +7,7 @@ export default function Footer() {
   const year = new Date().getFullYear()
 
   return (
-    <footer className="border-t-[3px] border-t-chart-3 bg-sidebar text-sidebar-foreground">
+    <footer className="border-t-[3px] border-t-chart-3 bg-sidebar pb-20 text-sidebar-foreground">
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
         <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
           <div>
