@@ -11,7 +11,7 @@ export default function BranchesSection() {
             <ApperIcon name="Route" className="h-4 w-4" />
             हमारे 11 शोरूम
           </span>
-          <h2 className="mt-4 font-heading text-3xl font-extrabold text-foreground sm:text-4xl">
+          <h2 className="eyebrow-rule mt-4 font-heading text-3xl font-extrabold text-foreground sm:text-4xl">
             आपके शहर में भी हम मौजूद हैं
           </h2>
           <p className="mt-3 text-muted-foreground">

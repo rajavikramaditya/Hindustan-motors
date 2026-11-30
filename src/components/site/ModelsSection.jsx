@@ -15,7 +15,7 @@ export default function ModelsSection() {
             <ApperIcon name="Bike" className="h-4 w-4" />
             Badshah के 6 मॉडल
           </span>
-          <h2 className="mt-4 font-heading text-3xl font-extrabold text-foreground sm:text-4xl">
+          <h2 className="eyebrow-rule mt-4 font-heading text-3xl font-extrabold text-foreground sm:text-4xl">
             हर ज़रूरत के लिए सही e-Rickshaw
           </h2>
           <p className="mt-3 text-muted-foreground">

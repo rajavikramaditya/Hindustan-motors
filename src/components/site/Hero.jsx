@@ -50,10 +50,10 @@ export default function Hero() {
 
           <h1 className="mt-5 font-heading text-4xl font-extrabold leading-tight sm:text-5xl">
             हिंदुस्तान मोटर्स
-            <span className="block text-chart-3">ई-रिक्शा</span>
+            <span className="block text-chart-3">ई-रिक्शा डीलर, उरई</span>
           </h1>
           <p className="mt-3 max-w-xl text-lg font-medium text-primary-foreground/85">
-            हर सफर में भरोसा — बुंदेलखंड के 11 शहरों में आपका सबसे भरोसेमंद e-Rickshaw डीलर। फाइनेंस, RTO
+            हर सफर में भरोसा — उरई, कोंच, कालपी, झांसी समेत बुंदेलखंड के 11 शहरों में आपका भरोसेमंद Badshah e-Rickshaw डीलर। फाइनेंस, RTO
             रजिस्ट्रेशन और फ्री सर्विस — सब एक ही जगह।
           </p>
 

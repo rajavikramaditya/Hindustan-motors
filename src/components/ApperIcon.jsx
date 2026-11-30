@@ -1,5 +1,5 @@
 import {
-  AlertCircle, ArrowLeft, ArrowRight, Award, BadgeCheck, Bike, Building2, CheckCircle2, Crown,
+  AlertCircle, ChevronDown, CircleHelp, ArrowLeft, ArrowRight, Award, BadgeCheck, Bike, Building2, CheckCircle2, Crown,
   FileCheck2, Gem, Headset, MapPin, Menu, MessageCircle, MessageSquarePlus, Percent, Phone, Play,
   Route, Send, ShieldCheck, Sparkles, Star, Store, Tags, UserRound, Users, Wrench, X, Zap,
 } from 'lucide-react';
@@ -8,7 +8,7 @@ import { memo } from 'react';
 // Only the icons the site uses are imported, so the bundle stays small.
 // Add a new icon to this list before using its name elsewhere.
 const ICONS = {
-  AlertCircle, ArrowLeft, ArrowRight, Award, BadgeCheck, Bike, Building2, CheckCircle2, Crown,
+  AlertCircle, ChevronDown, CircleHelp, ArrowLeft, ArrowRight, Award, BadgeCheck, Bike, Building2, CheckCircle2, Crown,
   FileCheck2, Gem, Headset, MapPin, Menu, MessageCircle, MessageSquarePlus, Percent, Phone, Play,
   Route, Send, ShieldCheck, Sparkles, Star, Store, Tags, UserRound, Users, Wrench, X, Zap,
 };
