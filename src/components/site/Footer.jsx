@@ -87,7 +87,7 @@ export default function Footer() {
           <p className="rounded-full border border-sidebar-border bg-white/5 px-4 py-1.5">
             Design &amp; Developed by{' '}
             <a
-              href="https://orbitcore.in"
+              href="https://www.orbitcore.in/"
               target="_blank"
               rel="noopener"
               className="font-bold text-sidebar-primary underline-offset-4 transition-colors hover:underline"
